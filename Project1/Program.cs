@@ -99,7 +99,7 @@ namespace Project1
         }
 
 
-        // задание 3
+        // для задания 3
         interface IPrintable
         {
             void PrintInfo();
@@ -125,14 +125,14 @@ namespace Project1
             }
         }
         
-        // задание 5
+        // для задания 5
         static async Task<int> GetDataAsync()
         {
             await Task.Delay(2000);
             return 2;
         }
 
-        // задание 6
+        // для задания 6
         interface IPerson
         {
             string Name { get; }
